@@ -1,0 +1,10 @@
+name: ara5735
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital File Organization Planner — Local digital file organization planner with goals, tasks, deadlines and on-device reminders (ARA 5735, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5735:
+    main: src/main.cr
